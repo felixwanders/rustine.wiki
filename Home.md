@@ -1,43 +1,37 @@
-# brainstorm
+# idées
 
-- aide auto-réparation vélo
-- ressources sur le vélo (composants, outils,...)
-- liste ateliers auto-réparation vélo, réparateurs indépendants et ateliers (où trouver un outils, combien un service coûte,...)
-- product for the people
-- FLOSS
-- indice de réparabilité
-- prendre en charge tous les types de vélos
-- collaboratif
-- ui unifiée
+- section "apprendre" :
+  - pages visibles
+    - liste outils
+    - liste procédures de réparation
+  - pages cachées
+    - liste problèmes
+    - liste symptomes
+- section "réparer"
+  - outils de diagnostic pour arriver au problème (à pousser) :
+    - cliquer sur une image de vélo pour montrer où il y a un pb
+    - répondre à des questions binaires pour arriver à la source du problème (sorte de clé de détermination)
+  - reconnaissance d'images ?
+- section "get help from a human"
+  - liste ateliers auto-réparation vélo
+  - liste réparateurs indépendants et ateliers (à voir)
+
+# autres idées à réfléchir
+
+- indice de réparabilité vélo et par mécanisme vélo : frein patin v brake, freins à disque hydraulique,...
 
 - différents systèmes pour trouver le problème :
 
-  - cliquer sur une image de vélo pour montrer où il y a un pb
-  - répondre à des questions binaires pour arriver à la source du problème (sorte de clé de détermination)
-  - reconnaissance d'images ?
-
-- ajout de son vélo et des différents composants pour suivre les réparations, l'état des composants et consommables,...
-
-- indice de réparabilité par mécanisme vélo : frein patin v brake, freins à disque hydraulique,...
+- ajout de son vélo et des différents composants pour suivre les réparations, l'état des composants et consommables,... (nécessite de passer en dynamique)
 
 # stack
 
-- front
-
-  - sveltekit
-  - bootstrap
-
-- back
-
-  - directus
-
-- déploiement
-
-  - cloudfare pages?
-  - github pages?
-  - gitlab pages?
-
-- à terme, si le projet aboutit, penser à essayer de se faire héberger comme service public libre (framasoft, la contre voie,...)
+- [SvelteKit](https://svelte.dev/)
+- [Directus](https://directus.io/)
+- [shadcn-svelte](https://www.shadcn-svelte.com/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Paraglide](https://inlang.com/m/dxnzrydw/paraglide-sveltekit-i18n)
+- [Cloudflare Pages](https://pages.cloudflare.com/)
 
 # misc
 
@@ -125,7 +119,7 @@ classDiagram
   }
 
   class ToolCategory {
-    String slug 
+    String slug
     *String name
   }
 
