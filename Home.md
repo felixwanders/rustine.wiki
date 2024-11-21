@@ -1,20 +1,40 @@
 # idées
 
+## sidebar
+
+- accueil
+
+  - Hero
+    - liens vers réparer et apprendre
+  - Features
+    - liens vers toutes les fonctionnalités de l'app
+  - FAQ
+    - réponses à quelques questions
+
 - section "apprendre" :
+
   - pages visibles
     - liste outils
     - liste procédures de réparation
   - pages cachées
     - liste problèmes
     - liste symptomes
+
 - section "réparer"
+
   - outils de diagnostic pour arriver au problème (à pousser) :
     - cliquer sur une image de vélo pour montrer où il y a un pb
     - répondre à des questions binaires pour arriver à la source du problème (sorte de clé de détermination)
   - reconnaissance d'images ?
+
 - section "get help from a human"
+
   - liste ateliers auto-réparation vélo
   - liste réparateurs indépendants et ateliers (à voir)
+
+- à propos
+  - description
+  - manifesto
 
 # autres idées à réfléchir
 
