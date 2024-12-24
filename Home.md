@@ -173,3 +173,9 @@ classDiagram
   Tool "0..n" --> "1" ToolRef : is a product of a type
   Tool "0..n" --> "1" Brand : is a product of the brand
 ```
+
+---
+
+# UX Checklist
+
+http://www.ux-checklist.com/
